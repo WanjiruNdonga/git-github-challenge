@@ -62,4 +62,9 @@ Feature Branch: Isolated environment for new work
 Branch Pointer: Moves forward with each new commit
 Merge: Combine changes from one branch into another
 
+✅ Tips:
+
+Branching is safe — changes in a branch don’t affect main until merged.
+Merge conflicts happen when two branches change the same lines; resolve carefully.
+Always git add the resolved files before committing the merge.
 
