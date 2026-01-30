@@ -62,4 +62,19 @@ Feature Branch: Isolated environment for new work
 Branch Pointer: Moves forward with each new commit
 Merge: Combine changes from one branch into another
 
+========
+BRANCH COMMANDS
+========
+
+git status           # See current branch and any changes
+git branch           # List all branches, shows current branch with *
+git branch <branch-name>        # Create a branch without switching
+git checkout -b <branch-name>   # Create a branch AND switch to it
+git switch -c <branch-name>     # Alternative for creating and switching
+git checkout <branch-name>      # Switch to an existing branch
+git switch <branch-name>        # Alternative modern command
+git merge <branch-name>         # Merge another branch into current branch
+git branch -d <branch-name>     # Delete a branch safely (only if merged)
+git branch -D <branch-name>     # Force delete (even if unmerged)
+git log --oneline --graph --all --decorate
 
