@@ -49,3 +49,17 @@ COMMITTING CHANGES
 git commit -m "Message"          # Commit staged changes with a message
 git commit --amend -m "New message"  # Edit the last commit message
 
+========
+GIT BRANCHES
+========
+
+Branch = A lightweight, movable pointer to a specific commit. Not a full copy of the repository!
+
+Key Concepts:
+
+Main/Master: Default branch (usually production-ready code)
+Feature Branch: Isolated environment for new work
+Branch Pointer: Moves forward with each new commit
+Merge: Combine changes from one branch into another
+
+
