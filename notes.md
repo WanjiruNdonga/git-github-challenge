@@ -33,4 +33,19 @@ git log --oneline        # Show commit history in short form
 git diff                 # Show unstaged changes
 git diff --staged        # Show staged changes
 
+========
+ADDING/STAGING CHANGES
+========
+
+git add <file>           # Stage a specific file
+git add .                # Stage all changes in current directory
+git restore <file>       # Discard changes in working directory
+git restore --staged <file>  # Unstage a staged file
+
+=======
+COMMITTING CHANGES
+=======
+
+git commit -m "Message"          # Commit staged changes with a message
+git commit --amend -m "New message"  # Edit the last commit message
 
