@@ -23,3 +23,14 @@ git config --global user.name "Your Name"    # Set your Git username
 git config --global user.email "you@example.com" # Set your Git email
 git clone <repo_url>     # Clone a remote repository locally
 
+========
+CHECKING STATUS/HISTORY
+========
+
+git status               # See which files are modified, staged, or untracked
+git log                  # Show commit history (detailed)
+git log --oneline        # Show commit history in short form
+git diff                 # Show unstaged changes
+git diff --staged        # Show staged changes
+
+
